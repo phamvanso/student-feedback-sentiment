@@ -1,0 +1,11 @@
+Linear SVM, tách từ
+
+              precision    recall  f1-score   support
+
+    tiêu cực      0.867     0.954     0.908      1409
+  trung tính      0.443     0.323     0.374       167
+    tích cực      0.948     0.891     0.919      1590
+
+    accuracy                          0.889      3166
+   macro avg      0.753     0.723     0.734      3166
+weighted avg      0.886     0.889     0.885      3166

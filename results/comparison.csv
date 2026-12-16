@@ -1,0 +1,11 @@
+﻿tiền xử lý,mô hình,tham số,val macro-F1,test macro-F1,test accuracy
+không tách từ,Baseline (lớp đông nhất),{},0.2247,0.2229,0.5022
+không tách từ,Naive Bayes,{'alpha': 0.05},0.7208,0.6626,0.868
+không tách từ,Logistic Regression,"{'C': 10, 'class_weight': None}",0.7929,0.7201,0.8961
+không tách từ,Linear SVM,"{'C': 0.1, 'class_weight': 'balanced'}",0.795,0.7423,0.8885
+không tách từ,Random Forest,"{'class_weight': 'balanced_subsample', 'min_samples_leaf': 1}",0.7182,0.6971,0.8677
+tách từ,Baseline (lớp đông nhất),{},0.2247,0.2229,0.5022
+tách từ,Naive Bayes,{'alpha': 0.05},0.7153,0.6666,0.8762
+tách từ,Logistic Regression,"{'C': 10, 'class_weight': None}",0.7939,0.7111,0.8936
+tách từ,Linear SVM,"{'C': 0.1, 'class_weight': 'balanced'}",0.8107,0.7337,0.8891
+tách từ,Random Forest,"{'class_weight': 'balanced_subsample', 'min_samples_leaf': 1}",0.7386,0.6905,0.874
